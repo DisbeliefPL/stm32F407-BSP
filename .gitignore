@@ -1,0 +1,5 @@
+*.json
+/app/build/
+/boot/build/
+.clangd
+.cache
